@@ -4,6 +4,7 @@
     --hover-color: #6f9bdd9b;
     --black-light: #1D1D1F;
     --black-dark: #020202;
+    --gray-dark:#18191F;
     --smoky-1: #4B5563;
     --smoky-2: #7A7A7A;
     --smoky-3: #828080;
@@ -23,6 +24,7 @@
 
 
     /** Font Size  */
+    --FontSize-small: 1.4rem;
     --FontSize-regular-1: 1.6rem;
     --FontSize-regular-2: 1.8rem;
     --FontSize-regular-3: 2rem;
@@ -82,7 +84,7 @@ html {
 }
 
 body {
-    background: linear-gradient(181deg, #cad3fa 0%, #e9eaf2 50%, #7d5b9e 100%);
+    background: linear-gradient(181deg, #cad3fa 0%, #e9eaf2 50%, #c7bad3 100%);
     background-repeat: no-repeat;
     font-family: var(--font-family);
     overflow-x: hidden;
@@ -221,7 +223,7 @@ header, main, footer {
     align-items: center;
 }
 
-.card-item {
+.hero-card-item {
     max-width: 29rem;
     width: 25%;
     background-color: #FFFFFF8F;
@@ -243,3 +245,82 @@ header, main, footer {
     font-weight: 400;
     color: var(--smoky-1);
 }
+
+
+/* Doctor Section */
+
+.doctor {margin-block: 12rem;}
+
+
+
+.doctor-title {
+    font-size: var(--FontSize-title-1);
+    color: var(--gray-dark);
+    font-weight: 700;
+    margin-inline: auto;
+    position: relative;
+    width: max-content;
+    margin-block-end: 4rem;
+}
+
+.doctor-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0.3rem;
+    border-radius: .5rem;
+    background-color: var(--btn-color);
+}
+
+.doctor-card {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-block-end: 4rem;
+}
+
+.doctor-card-item {
+    max-width: 24%;
+    min-width: 20rem;
+    background-color: #FFFFFF8F;
+    border: 1px solid var(--white-1);
+    border-radius: 1.6rem;
+    padding: 4rem 2.5rem 3rem;
+}
+
+.card-item-photo {
+    width: 7.8rem;
+    height: 7.8rem;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-inline: auto;
+    margin-block-end: .8rem;
+}
+
+.card-item-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-item-title {
+    text-align: center;
+    font-weight: 500;
+    color: var(--black-dark);
+    font-size: var(--FontSize-regular-1);
+    margin-block-end: .8rem;
+}
+
+.card-item-info {
+    font-size: var(--FontSize-small);
+    font-weight: 400;
+    color: var(--smoky-1);
+    line-height: var(--line-height-1);
+    min-height: 14rem;
+}
+
+.doctor .btn-1, .doctor .btn-2 { margin-inline: auto;}
