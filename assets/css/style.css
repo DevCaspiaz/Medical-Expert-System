@@ -13,7 +13,8 @@
     --blue-2: #16191C;
     --white-1: #FDFDFD;
     --white-2: #FFFFFF;
-    --border: #F4511E;
+    --border-1: #F4511E;
+    --border-2: #FFFFFF8F;
     
 
 
@@ -155,6 +156,8 @@ header, main, footer {
     border-radius: var(--small-radius-1);
 }
 
+.section { margin-block-end: 12rem;}
+
 .section-title {
     font-size: var(--FontSize-title-1);
     color: var(--gray-dark);
@@ -164,6 +167,7 @@ header, main, footer {
     width: max-content;
     margin-block-end: 4rem;
 }
+
 .section-title::after {
     content: "";
     position: absolute;
@@ -175,6 +179,10 @@ header, main, footer {
     background-color: var(--btn-color);
 }
 
+.border { 
+    border: 1px solid var(--border-2);
+    border-radius: var(--regular-radius);
+}
 
 /* Header */
 .header {
@@ -268,9 +276,49 @@ header, main, footer {
     max-width: 29rem;
     width: 25%;
     background-color: #FFFFFF8F;
-    border-radius: var(--regular-radius);
     padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
 }
+
+.hero-card-item::before {
+    content: "";
+    position: absolute;
+    top: -20%;
+    left: -200%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(195, 164, 225, 0.5), rgba(139, 197, 232, 0.5),
+        transparent
+    );
+    transform: skewY(-45deg);
+    z-index: 2;
+    animation: shine 2s linear infinite;
+}
+
+.hero-card-item:nth-child(1)::before {
+    animation-delay: 0s;
+}
+
+.hero-card-item:nth-child(2)::before {
+    animation-delay: .5s;
+}
+
+.hero-card-item:nth-child(3)::before {
+    animation-delay: 1s;
+}
+
+@keyframes shine {
+    0% { left: -200%;}
+
+    33% { left: 100%;}
+
+    100% { left: 100%;}
+}
+
 
 .card-item-num {
     font-size: var(--FontSize-header-2);
@@ -289,8 +337,6 @@ header, main, footer {
 
 
 /* Doctor Section */
-
-.doctor {margin-block: 12rem;}
 
 .doctor-card {
     display: flex;
@@ -361,11 +407,8 @@ header, main, footer {
 
 /* Comment Section */
 
-.comment { margin-block-end: 12rem;}
-
 .comment .container {
     background-color: #FFFFFF66;
-    border-radius: var(--regular-radius);
     padding-block: 5rem;
     padding-inline: 15rem;
 }
@@ -413,7 +456,7 @@ header, main, footer {
 .pacient-box .pacient-image {
     width: 5.8rem;
     height: 5.8rem;
-    border: 2px solid var(--border);
+    border: 2px solid var(--border-1);
     border-radius: var(--circule-radius);
     overflow: hidden;
 }
@@ -451,14 +494,13 @@ header, main, footer {
 }
 
 .blog-card {
-    border-radius: var(--regular-radius);
     background-color: var(--white-2);
+    align-self: self-start;
 }
 
 .blog .blog-img {
     width: 100%;
     height: 25rem;
-
 }
 
 .blog-img img {
@@ -491,5 +533,57 @@ header, main, footer {
 }
 
 .blog .btn { margin-inline: auto;}
+
+.blog .see-ctrl {
+    cursor: pointer;
+    color: var(--btn-color);
+}
+
+
+/* FAQ Section */
+
+.faq .container {
+    padding: 9rem 12rem;
+    background-color: #FFFFFF66;
+}
+
+.faq-item { 
+    padding: 3rem 4rem;
+    border-bottom: 1px solid #caccdb;
+}
+
+.faq-question h4, .faq-answer p, .faq-question .icon {
+    font-size: var(--FontSize-regular-3);
+    line-height: var(--line-height-2);
+    color: var(--black-dark);
+}
+
+.faq-question { 
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-block-end: 1.1rem;
+    gap: .5rem;
+}
+
+.faq-question h4, .faq-question .icon { cursor: pointer;}
+
+.faq-question .icon { font-size: var(--FontSize-regular-3);}
+
+.faq-answer { 
+    width: 90%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+}
+
+.faq-item.active { border-bottom: 1px solid var(--btn-color); }
+
+.faq-item.active .faq-question * { color: var(--btn-color);}
+
+.faq-item.active .faq-answer { display: block;};
+
+
+
 
 
