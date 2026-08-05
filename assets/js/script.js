@@ -4,6 +4,8 @@ document.querySelectorAll("[data-card-group]").forEach(group => {
 
     const moreBtn = group.querySelector(".more");
     const lessBtn = group.querySelector(".less");
+    lessBtn.style.display = "none";
+
     const moreItems = group.querySelectorAll(".more-item");
 
     moreBtn.addEventListener("click", () => {
@@ -104,30 +106,36 @@ document.querySelectorAll(".blog-card").forEach(card => {
 
 const faqItems = document.querySelectorAll(".faq-item");
 
-faqItems.forEach(item => {
-
-    const question = item.querySelector(".faq-question");
+function closeFaqItem(item) {
     const answer = item.querySelector(".faq-answer");
     const icon = item.querySelector(".icon");
 
+    item.classList.remove("active");
+    answer.style.maxHeight = null;
+    icon.textContent = "+";
+}
+
+function openFaqItem(item) {
+    const answer = item.querySelector(".faq-answer");
+    const icon = item.querySelector(".icon");
+
+    item.classList.add("active");
+    answer.style.maxHeight = answer.scrollHeight + "px";
+    icon.textContent = "-";
+}
+
+faqItems.forEach(item => {
+    const question = item.querySelector(".faq-question");
+
     question.addEventListener("click", () => {
+        const isActive = item.classList.contains("active");
 
-        item.classList.toggle("active");
+        faqItems.forEach(otherItem => closeFaqItem(otherItem));
 
-        if (item.classList.contains("active")) {
-
-            answer.style.maxHeight = answer.scrollHeight + "px";
-            icon.textContent = "-";
-
-        } else {
-
-            answer.style.maxHeight = null;
-            icon.textContent = "+";
-
+        if (!isActive) {
+            openFaqItem(item);
         }
-
     });
-
 });
 
 

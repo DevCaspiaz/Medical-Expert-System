@@ -25,12 +25,14 @@
 
         <img src="./assets/img/logo.svg" alt="logo">
 
-        <ul class="list header-list">
-            <li class="list-item"><a href="#" class="list-link">About Us</a></li>
-            <li class="list-item"><a href="#" class="list-link">Doctors</a></li>
-            <li class="list-item"><a href="#" class="list-link">Blog</a></li>
-            <li class="list-item"><a href="#" class="list-link">Contact</a></li>
-        </ul>
+        <nav aria-label="Main">
+            <ul class="list header-list">
+                <li class="list-item"><a href="#about-us" class="list-link">About Us</a></li>
+                <li class="list-item"><a href="#doctor" class="list-link">Doctors</a></li>
+                <li class="list-item"><a href="#blog" class="list-link">Blog</a></li>
+                <li class="list-item"><a href="#contact" class="list-link">Contact</a></li>
+            </ul>
+        </nav>
 
         <div class="enter">
 
@@ -52,13 +54,13 @@
 
                 <div class="container">
 
-                    <h2 class="hero-title">Take a step towards healthier futures with us.</h2>
+                    <h1 class="hero-title">Take a step towards healthier futures with us.</h1>
 
                     <div class="hero-content">
 
                         <p class="hero-text">Enter your analysis results to get a real-time diagnosis of respiratory diseases, and choose which doctor to consult based on the results.</p>
 
-                        <button class="hero-btn btn-1 btn">Diagnosis</button>
+                        <button type="button" class="hero-btn btn-1 btn">Diagnosis</button>
 
                     </div>
 
@@ -66,7 +68,7 @@
                 
 
 
-                <div class="hero-card">
+                <div class="hero-card" id="about-us">
 
                     <div class="hero-card-item border">
 
@@ -101,7 +103,7 @@
             <!-- DOCTOR SECTION -->
             <section class="section doctor" data-card-group>
 
-                <h3 class="doctor-title section-title">Doctors</h3>
+                <h2 id="doctor" class="doctor-title section-title">Doctors</h2>
 
                 <div class="doctor-card">
 
@@ -114,7 +116,7 @@
 
                         <p class="card-item-info">For more than 10 years, Lale Mammedli <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -126,7 +128,7 @@
 
                         <p class="card-item-info">For more than 10 years, Husein Muradov <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -138,7 +140,7 @@
 
                         <p class="card-item-info">For more than 10 years, Aziz Hasimli <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -150,7 +152,7 @@
 
                         <p class="card-item-info">For more than 10 years, Gunay Hajiyeva <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -162,7 +164,7 @@
 
                         <p class="card-item-info">For more than 10 years, Lale Mammedli <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -174,7 +176,7 @@
 
                         <p class="card-item-info">For more than 10 years, Husein Muradov <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -186,7 +188,7 @@
 
                         <p class="card-item-info">For more than 10 years, Aziz Hasimli <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
@@ -198,16 +200,16 @@
 
                         <p class="card-item-info">For more than 10 years, Gunay Hajiyeva <br> has been working as a phthisiatrician at the Central Customs Hospital.</p>
 
-                        <button class="btn-2 btn">Reservation</button>
+                        <button type="button" class="btn-2 btn">Reservation</button>
 
                     </div>
 
 
                 </div>
 
-                <button class="btn btn-1 more">Show more</button>
+                <button type="button" class="btn btn-1 more">Show more</button>
 
-                <button class="btn btn-1 less">Show less</button>
+                <button type="button" class="btn btn-1 less">Show less</button>
 
             </section>
 
@@ -215,7 +217,7 @@
             <!-- COMMENTS SECTION -->
             <section class="section comment">
 
-                <h3 class="comment-title section-title">Comments</h3>
+                <h2 class="comment-title section-title">Comments</h2>
 
                 <div class="container border">
 
@@ -293,8 +295,8 @@
 
                     <div class="arrows">
 
-                        <a href="#"><img src="./assets/img/arrow-left.svg" alt="arrow left" class="prev"></a>
-                        <a href="#"><img src="./assets/img/arrow-right.svg" alt="arrow right" class="next"></a>
+                        <button type="button"><img src="./assets/img/arrow-left.svg" alt="arrow left" class="prev"></button>
+                        <button type="button"><img src="./assets/img/arrow-right.svg" alt="arrow right" class="next"></button>
 
                     </div>
 
@@ -306,7 +308,7 @@
             <!-- BLOG SECTION -->
             <section class="section blog" data-card-group>
 
-                <h3 class="section-title">Blog</h3>
+                <h2 class="section-title" id="blog">Blog</h2>
 
                 <div class="container">
 
@@ -316,7 +318,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -330,7 +332,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -344,7 +346,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -358,7 +360,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -372,7 +374,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -386,7 +388,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -400,7 +402,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -414,7 +416,7 @@
 
                         <div class="blog-info">
 
-                            <h4 class="blog-title">Symptoms of tuberculosis</h4>
+                            <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
                             <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
 
@@ -424,9 +426,9 @@
 
                 </div>
                 
-                <button class="btn btn-1 more">Show more</button>
+                <button type="button" class="btn btn-1 more">Show more</button>
 
-                <button class="btn btn-1 less">Show less</button>
+                <button type="button" class="btn btn-1 less">Show less</button>
 
             </section>
 
@@ -434,7 +436,7 @@
             <!-- FAQ SECTION -->
             <section class="section faq">
 
-                <h3 class="section-title">Frequently Asked Questions</h3>
+                <h2 class="section-title">Frequently Asked Questions</h2>
 
                 <div class="container border">
 
@@ -544,11 +546,60 @@
 
     </main>
 
-    <footer>
+    <footer class="footer">
+
+        <div class="footer-items">
+
+            <nav class="footer-nav">
+
+                <ul class="footer-list">
+                    <li class="footer-list__title"><strong>About Us</strong></li>
+                    <li class="footer-list__item"><a href="#">Doctors</a></li>
+                    <li class="footer-list__item"><a href="#">Blog</a></li>
+                </ul>
+
+                <ul class="footer-list">
+                    <li class="footer-list__title"><strong>Service</strong></li>
+                    <li class="footer-list__item"><a href="#">Diagnosis</a></li>
+                </ul>
+
+                <ul class="footer-list" id="contact">
+                    <li class="footer-list__title"><strong>Contact</strong></li>
+                    <li class="footer-list__item">
+                        <a href="tel:11234567890" class="footer-icon">
+                            <img src="./assets/img/phone-icon.svg" alt="Phone Icon">
+                            <span class="span-contact">+1 123 456 7890</span>
+                        </a>
+                    </li>
+                    <li class="footer-list__item">
+                        <a href="mailto:example@gmail.com" class="footer-icon">
+                            <img src="./assets/img/mail-icon.svg" alt="Mail Icon">
+                            <span class="span-contact">example@gmail.com</span>
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <form action="#" class="footer-mail-form">
+
+                <h4 class="footer-mail__title">Enter your email to stay updated.</h4>
+
+                <div class="footer-mail-input">
+
+                    <input type="email" placeholder="example@gmail.com" autocomplete="off">
+
+                    <button type="submit" class="mail-btn"><img src="./assets/img/arrow-send.svg" alt="Send button"></button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <p class="copyright">&copy;2026 — Copyright</p>
         
     </footer>
-
-
 
     <script src="./assets/js/script.js"></script>
     
