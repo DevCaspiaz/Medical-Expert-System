@@ -1,3 +1,35 @@
+//*
+
+const menuBtn = document.querySelector(".burger-menu-btn");
+const closeBtn = document.querySelector(".close-burger-btn");
+
+const burgerMenu = document.querySelector(".burger-menu");
+const shadowWallpaper = document.querySelector(".burger-menu-shadow");
+
+menuBtn.addEventListener("click", (e) => {
+    e.preventDefault;
+    
+    if(e){
+        burgerMenu.style.display = "block";
+        burgerMenu.style.transform = "translateX(0)";
+
+        menuBtn.style.visibility = "hidden";
+        shadowWallpaper.style.display = "block";
+    }
+
+});
+
+closeBtn.addEventListener("click", (e) => {
+    e.preventDefault;
+    
+    if(e){
+        burgerMenu.style.transform = "translateX(-100%)";
+        menuBtn.style.visibility = "visible";
+        shadowWallpaper.style.display = "none";
+    }
+
+})
+
 //* "Show more-show less btn"
 
 document.querySelectorAll("[data-card-group]").forEach(group => {
@@ -24,10 +56,8 @@ document.querySelectorAll("[data-card-group]").forEach(group => {
         lessBtn.style.display = "none";
         moreBtn.style.display = "block";
     })
-})
-
-
-
+});
+    
 
 
 //*Slider Pacient Comments
@@ -35,45 +65,42 @@ document.querySelectorAll("[data-card-group]").forEach(group => {
 const slider = document.querySelector(".pacient-box");
 const cards = document.querySelectorAll(".pacient-content");
 
-const nextBtn = document.querySelector(".next").parentElement;
-const prevBtn = document.querySelector(".prev").parentElement;
+const prevBtn = document.querySelector(".prev");
+const nextBtn = document.querySelector(".next");
 
 let index = 0;
 
 function updateSlider() {
 
-    slider.style.transform = `translateX(-${index * 100}%)`;
+    slider.style.transform = `translateX(-${index*100}%)`;
 
-    if (index === cards.length - 1) {
-        nextBtn.style.visibility = "hidden";
-    } else {
-        nextBtn.style.visibility = "visible";
-    }
-}
+    nextBtn.style.visibility = index === cards.length - 1 ? "hidden" : "visible";
 
+    prevBtn.style.visibility = index === 0 ? "hidden" : "visible";
+
+};
 
 nextBtn.addEventListener("click", (e) => {
     e.preventDefault();
 
-    if (index < cards.length - 1) {
+    if(index < cards.length - 1) {
         index++;
         updateSlider();
     }
-});
 
+});
 
 prevBtn.addEventListener("click", (e) => {
     e.preventDefault();
 
-    if (index > 0) {
+    if(index > 0) {
         index--;
         updateSlider();
     }
+
 });
 
-
 updateSlider();
-
 
 
 //*Blog see more-less
