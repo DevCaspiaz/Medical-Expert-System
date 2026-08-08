@@ -863,6 +863,7 @@ header, main, footer>* {
         flex-direction: column;
         gap: 2rem;
     }
+    .blog-text { font-size: clamp(1.25rem, 0.607vw + 1.174rem, 1.563rem);}
 
 
     /* FAQ Section  */
