@@ -1,36 +1,85 @@
-//*
+//* BURGER MENU
+
 
 const menuBtn = document.querySelector(".burger-menu-btn");
+
 const closeBtn = document.querySelector(".close-burger-btn");
 
 const burgerMenu = document.querySelector(".burger-menu");
+
 const shadowWallpaper = document.querySelector(".burger-menu-shadow");
 
+const menuLinks = document.querySelectorAll(".burger-list-link");
+
+//Open menu
+function openMenu() {
+
+    burgerMenu.removeAttribute("inert");
+
+    burgerMenu.setAttribute("aria-hidden", "false");
+
+    burgerMenu.classList.add("is-open");
+
+    shadowWallpaper.classList.add("is-visible");
+
+    menuBtn.setAttribute("aria-expanded", "true");
+    
+    document.body.classList.add("menu-open");
+
+    closeBtn.focus();
+
+}
+//Close menu
+function closeMenu() {
+
+    burgerMenu.classList.remove("is-open")
+
+    shadowWallpaper.classList.remove("is-visible")
+
+    menuBtn.setAttribute("aria-expanded", "false");
+
+    document.body.classList.remove("menu-open");
+
+    menuBtn.focus();
+
+    burgerMenu.setAttribute("aria-hidden", "true");
+
+    burgerMenu.setAttribute("inert", "");
+    
+}
+
 menuBtn.addEventListener("click", (e) => {
-    e.preventDefault;
-    
-    if(e){
-        burgerMenu.style.display = "block";
-        burgerMenu.style.transform = "translateX(0)";
 
-        menuBtn.style.visibility = "hidden";
-        shadowWallpaper.style.display = "block";
-    }
+    e.preventDefault();
 
-});
-
-closeBtn.addEventListener("click", (e) => {
-    e.preventDefault;
-    
-    if(e){
-        burgerMenu.style.transform = "translateX(-100%)";
-        menuBtn.style.visibility = "visible";
-        shadowWallpaper.style.display = "none";
-    }
+    openMenu();
 
 })
 
-//* "Show more-show less btn"
+closeBtn.addEventListener("click", (e) => {
+
+    e.preventDefault();
+
+    closeMenu();
+
+})
+
+shadowWallpaper.addEventListener("click", () => { closeMenu();});
+
+document.addEventListener("keydown", (e) =>{
+
+    const isMenuOpen = burgerMenu.classList.contains("is-open");
+
+    if(e.key === "Escape" && isMenuOpen) {
+        closeMenu();
+    }
+})
+
+menuLinks.forEach((link) => { link.addEventListener("click", closeMenu);})
+
+
+
+//* "Show More-show less btn"
 
 document.querySelectorAll("[data-card-group]").forEach(group => {
 
@@ -41,10 +90,12 @@ document.querySelectorAll("[data-card-group]").forEach(group => {
     const moreItems = group.querySelectorAll(".more-item");
 
     moreBtn.addEventListener("click", () => {
+
         moreItems.forEach(item => {
             item.classList.add("show");
         });
         moreBtn.style.display = "none";
+        
         lessBtn.style.display = "block";
     });
 
@@ -56,6 +107,7 @@ document.querySelectorAll("[data-card-group]").forEach(group => {
         lessBtn.style.display = "none";
         moreBtn.style.display = "block";
     })
+
 });
     
 
@@ -106,25 +158,44 @@ updateSlider();
 //*Blog see more-less
 
 document.querySelectorAll(".blog-card").forEach(card => {
+
     const seeMore = card.querySelector(".see-more");
+
     const seeLess = card.querySelector(".see-less");
+
     const moreText = card.querySelector(".more-text");
 
     seeMore.style.display = "inline";
+
     seeLess.style.display = "none";
+
     moreText.style.display = "none";
+
     
     seeMore.addEventListener("click", () => {
-        seeLess.style.display = "inline";
-        moreText.style.display = "inline";
+
         seeMore.style.display = "none";
+
+        seeLess.style.display = "inline";
+
+        moreText.style.display = "inline";
+
+        seeLess.setAttribute("aria-expanded", "true");
+
     })
 
     seeLess.addEventListener("click", () => {
+
         seeLess.style.display = "none";
+
+        seeMore.style.display = "inline";
+
         moreText.style.display = "none";
-        seeMore.style.display = "inline";   
+
+        seeMore.setAttribute("aria-expanded", "false");
+
     })
+
 })
 
 
@@ -133,36 +204,65 @@ document.querySelectorAll(".blog-card").forEach(card => {
 
 const faqItems = document.querySelectorAll(".faq-item");
 
-function closeFaqItem(item) {
-    const answer = item.querySelector(".faq-answer");
-    const icon = item.querySelector(".icon");
-
-    item.classList.remove("active");
-    answer.style.maxHeight = null;
-    icon.textContent = "+";
-}
-
 function openFaqItem(item) {
+    
     const answer = item.querySelector(".faq-answer");
+
     const icon = item.querySelector(".icon");
+
+    const questionText = item.querySelector(".faq-question-title").textContent.trim();
 
     item.classList.add("active");
+
     answer.style.maxHeight = answer.scrollHeight + "px";
+
     icon.textContent = "-";
+
+    icon.setAttribute("aria-expanded", "true");
+
+    icon.setAttribute("aria-label", `Hide Answer: ${questionText}`);
+
 }
 
+function closeFaqItem(item) {
+
+    const answer = item.querySelector(".faq-answer");
+
+    const icon = item.querySelector(".icon");
+
+    const questionText = item.querySelector(".faq-question-title").textContent.trim();
+
+    item.classList.remove("active");
+
+    answer.style.maxHeight = null;
+
+    icon.textContent = "+";
+
+    icon.setAttribute("aria-expanded", "false");
+
+    icon.setAttribute("aria-label", `Show Answer: ${questionText}`);
+
+}
+
+
+
 faqItems.forEach(item => {
+
     const question = item.querySelector(".faq-question");
 
     question.addEventListener("click", () => {
+
         const isActive = item.classList.contains("active");
 
         faqItems.forEach(otherItem => closeFaqItem(otherItem));
 
         if (!isActive) {
+
             openFaqItem(item);
+
         }
     });
+
 });
 
 

@@ -24,15 +24,15 @@
     <header class="header">
 
         <!-- Burger Menu -->
-        <button type="button" class="burger-menu-btn">
-            <img src="./assets/img/menu.svg" alt="Menu Icon">
+        <button type="button" class="burger-menu-btn" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <img src="./assets/img/menu.svg" alt="">
         </button>
 
         <div class="burger-menu-shadow"></div>
 
-        <nav class="burger-menu">
-            <button type="button" class="close-burger-btn">
-                <img src="./assets/img/close.svg" alt="Close Burger Menu Button">
+        <nav class="burger-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
+            <button type="button" class="close-burger-btn" aria-label="Close Menu">
+                <img src="./assets/img/close.svg" alt="">
             </button>
 
             <ul class="burger-menu-list">
@@ -122,7 +122,7 @@
 
                     </div>
 
-                    <div class="hero-card-item border">
+                    <div class="hero-card-item item-2 border">
 
                         <div class="card-item-num">20+</div>
 
@@ -137,7 +137,6 @@
                         <p class="card-item-text">Satisfied patient</p>
 
                     </div>
-
 
                 </div>
 
@@ -339,8 +338,8 @@
 
                     <div class="arrows">
 
-                        <button type="button"><img src="./assets/img/arrow-left.svg" alt="arrow left" class="prev"></button>
-                        <button type="button"><img src="./assets/img/arrow-right.svg" alt="arrow right" class="next"></button>
+                        <button type="button" class="prev" aria-label="Previous comment"><img src="./assets/img/arrow-left.svg" alt=""></button>
+                        <button type="button" class="next" aria-label="Next comment"><img src="./assets/img/arrow-right.svg" alt=""></button>
 
                     </div>
 
@@ -364,7 +363,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-1">...See More</button> <span class="more-text" id="blog-more-1"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-1">See Less</button> </p>
 
                         </div>
 
@@ -378,7 +377,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-2">...See More</button> <span class="more-text" id="blog-more-2"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-2">See Less</button> </p>
 
                         </div>
 
@@ -392,7 +391,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-3">...See More</button> <span class="more-text" id="blog-more-3"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-3">See Less</button> </p>
 
                         </div>
 
@@ -406,7 +405,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-4">...See More</button> <span class="more-text" id="blog-more-4"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-4">See Less</button> </p>
 
                         </div>
 
@@ -420,7 +419,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-5">...See More</button> <span class="more-text" id="blog-more-5"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-5">See Less</button> </p>
 
                         </div>
 
@@ -434,7 +433,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-6">...See More</button> <span class="more-text" id="blog-more-6"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-6">See Less</button> </p>
 
                         </div>
 
@@ -448,7 +447,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-7">...See More</button> <span class="more-text" id="blog-more-7"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-7">See Less</button> </p>
 
                         </div>
 
@@ -462,7 +461,7 @@
 
                             <h3 class="blog-title">Symptoms of tuberculosis</h3>
 
-                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <span class="see-ctrl see-more">...See More</span> <span class="more-text"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span> <span class="see-ctrl see-less" >See Less</span> </p>
+                            <p class="blog-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem quam doloribus error quia vitae aperiam perferendis repellendus eaque maiores deleniti ipsa cum quisquam fuga, facilis quibusdam sunt distinctio consequuntur odit dolorum architecto. Pariatur dolores rerum, quasi exercitationem quos culpa aspernatur <button type="button" class="see-ctrl see-more" aria-expanded="false" aria-controls="blog-more-8">...See More</button> <span class="more-text" id="blog-more-8"> , illum necessitatibus est placeat sint facere quisquam omnis ut saepe?</span><button type="button" class="see-ctrl see-less" aria-expanded="true" aria-controls="blog-more-8">See Less</button> </p>
 
                         </div>
 
@@ -488,13 +487,13 @@
 
                             <div class="faq-question">
 
-                                <h4>How to heal?</h4>
+                                <h3 class="faq-question-title">How to heal?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: How to heal?" aria-expanded="false" aria-controls="faq-answer-1">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-1">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
@@ -504,13 +503,13 @@
 
                             <div class="faq-question">
 
-                                <h4>How to find a good doctor?</h4>
+                                <h3 class="faq-question-title">How to find a good doctor?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: How to find a good doctor?" aria-expanded="false" aria-controls="faq-answer-2">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-2">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
@@ -520,13 +519,13 @@
 
                             <div class="faq-question">
 
-                                <h4>How to enter the analysis results?</h4>
+                                <h3 class="faq-question-title">How to enter the analysis results?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: How to enter the analysis results?" aria-expanded="false" aria-controls="faq-answer-3">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-3">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
@@ -536,13 +535,13 @@
 
                             <div class="faq-question">
 
-                                <h4>How to register?</h4>
+                                <h3 class="faq-question-title">How to register?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: How to register?" aria-expanded="false" aria-controls="faq-answer-4">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-4">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
@@ -552,13 +551,13 @@
 
                             <div class="faq-question">
 
-                                <h4>Where should to provide the analysis?</h4>
+                                <h3 class="faq-question-title">Where should to provide the analysis?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: Where should to provide the analysis?" aria-expanded="false" aria-controls="faq-answer-5">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-5">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
@@ -568,13 +567,13 @@
 
                             <div class="faq-question">
 
-                                <h4>What is artificial intelligence?</h4>
+                                <h3 class="faq-question-title">What is artificial intelligence?</h3>
 
-                                <span class="icon">+</span>
+                                <button type="button" class="icon"  aria-label="Show answer: What is artificial intelligence?" aria-expanded="false" aria-controls="faq-answer-6">+</button>
 
                             </div>
 
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faq-answer-6">
                                 <p>Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.</p>
                             </div>
 
