@@ -73,7 +73,7 @@ document.addEventListener("keydown", (e) =>{
     if(e.key === "Escape" && isMenuOpen) {
         closeMenu();
     }
-})
+});
 
 menuLinks.forEach((link) => { link.addEventListener("click", closeMenu);})
 
@@ -133,6 +133,7 @@ function updateSlider() {
 };
 
 nextBtn.addEventListener("click", (e) => {
+    
     e.preventDefault();
 
     if(index < cards.length - 1) {
@@ -143,6 +144,7 @@ nextBtn.addEventListener("click", (e) => {
 });
 
 prevBtn.addEventListener("click", (e) => {
+
     e.preventDefault();
 
     if(index > 0) {

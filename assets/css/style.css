@@ -257,14 +257,14 @@ header, main, footer>* {
     height: 100%;
     top: 0;
     left: 0;
-    background-color:rgba(255, 255, 255, 0.4);
+    background-color:rgba(255, 255, 255, 0.406);
     backdrop-filter: blur(16px) brightness(0.97) grayscale(11%);
     width: 60vw;
     z-index: 998;
     padding-block-start: 4rem;
     padding-inline-start: 2rem;
     transform: translateX(-100%);
-    transition: all .3s;
+    transition: transform .3s;
 }
 
 .burger-menu.is-open {
@@ -278,7 +278,7 @@ header, main, footer>* {
     width: 100%;
     top: 0;
     left: 0;
-    background-color: transparent;
+    background-color: rgba(134, 145, 242, 0.39);
     opacity: 1;
     z-index: 9;
 }
@@ -784,6 +784,7 @@ body.menu-open{
     header, main, footer>* { 
         width: 85%;
         overflow: hidden;
+        padding-inline: 1rem;
     }
 
     .section-title { 
