@@ -6,7 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
     <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg">
-    <title>Medical Expert System | Register</title>
+    <title>Medical Expert System | Log In</title>
     <!-- CSS -->
 
     <link rel="stylesheet" href="./assets/css/login.css">
@@ -34,35 +34,37 @@
 
                         Identification number
 
-                        <input type="number" placeholder="XXXX" name="number" id="number" required>
+                        <input type="text" inputmode="numeric" placeholder="XXXX" name="number" id="number" autocomplete="username" required>
 
                     </label>
 
                     <label for="password" class="password">
 
                         Password
-                        <input type="password" placeholder="***" name="password" id="password" required>
+                        <input type="password" placeholder="***" name="password" id="password" autocomplete="current-password" required>
                         
-                        <img src="./assets/img/visibility-off.svg" alt="" class="visibility-off">
+                        <button type="button" aria-label="Show password" aria-pressed="false"><img src="./assets/img/visibility-off.svg" alt="" class="visibility-off"></button>
 
-                        <img src="./assets/img/visibility-on.svg" alt="" class="visibility-on">
+                        <button type="button" aria-label="Hide password" aria-pressed="true"><img src="./assets/img/visibility-on.svg" alt="" class="visibility-on"></button>
 
                     </label>
 
-                    <label for="remember" class="remember">
+                    <div class="remember">
 
-                        <div>
+                        <label for="remember" class="remember-label">
                             <input type="checkbox" name="remember" id="remember">
 
-                            <span for="remember">Remember</span></div>
+                            <span>Remember</span>
+
+                        </label>
 
                         <a href="#" class="get-forgot">I forgot the password</a>
                         
-                    </label>
+                    </div>
 
-                    <button class="btn btn-1">Enter</button>
+                    <button type="submit" class="btn btn-1">Enter</button>
 
-                    <button class="btn btn-2">Register</button>
+                    <button type="button" class="btn btn-2">Register</button>
 
                 </form>
                 

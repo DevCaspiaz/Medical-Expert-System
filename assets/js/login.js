@@ -8,8 +8,6 @@ visibilityOff.addEventListener("click", () => {
 
     password.type="text";
 
-    password.placeholder="qwerty"
-
     visibilityOn.style.display = "block";
 
     visibilityOff.style.display = "none";
@@ -19,8 +17,6 @@ visibilityOff.addEventListener("click", () => {
 visibilityOn.addEventListener("click", () => {
 
     password.type="password";
-
-    password.placeholder="***"
 
     visibilityOff.style.display = "block";
 
