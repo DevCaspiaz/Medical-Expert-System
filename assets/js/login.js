@@ -22,4 +22,4 @@ visibilityOn.addEventListener("click", () => {
 
     visibilityOn.style.display = "none";
 
-})
+});

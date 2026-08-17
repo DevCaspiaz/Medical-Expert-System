@@ -223,22 +223,6 @@ form input {
 
 /**REMEMBER ME  */
 
-
-
-/* .remember input[type="checkbox"] {
-    margin: 0;
-    vertical-align: middle;
-}
-
-.remember span {
-    color: var(--title-smoky);
-}
-
-.remember .get-forgot {
-    text-decoration-line: underline;
-    color: var(--btn-color);
-} */
-
 .remember, .remember .remember-label {
     display: flex;
     align-items: center;
