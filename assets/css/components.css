@@ -1,0 +1,80 @@
+#dna-1 {
+    position: absolute;
+    right: 0;
+    top: -6rem;
+    z-index: -1;
+    animation: move 5s linear infinite;
+    transform: rotate(-25deg);
+}
+
+@keyframes move {
+    0%,
+    100% {
+        transform: rotate(-25deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(-25deg) translateY(2rem);
+    }
+}
+
+header, main, footer>* {
+    width: 60%;
+    margin-inline: auto;
+}
+
+.btn {
+    width: max-content;
+    padding: .8rem 1.6rem;
+    border: 1px solid var(--btn-color);
+    font-size: var(--FontSize-regular-3);
+    transition: all .2s;
+}
+
+.btn:is(:hover, :focus-visible) { 
+    transform: scale(1.05);
+    background-color: var(--blue-1);
+    color: var(--white-2);
+    border-color: var(--blue-1);
+}
+
+.btn-1 {
+    color: var(--white-2);
+    background-color: var(--btn-color);
+    border-radius: var(--small-radius-2);
+}
+
+.btn-2 {
+    color: var(--btn-color);
+    background-color: transparent;
+    font-size: var(--FontSize-regular-1);
+    border-radius: var(--small-radius-1);
+}
+
+.section { margin-block-end: 12rem;}
+
+.section-title {
+    font-size: var(--FontSize-title-1);
+    color: var(--gray-dark);
+    font-weight: 700;
+    margin-inline: auto;
+    position: relative;
+    width: max-content;
+    margin-block-end: 4rem;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0.3rem;
+    border-radius: var(--small-radius-1);
+    background-color: var(--btn-color);
+}
+
+.border { 
+    border: 1px solid var(--glass-bg);
+    border-radius: var(--regular-radius);
+}

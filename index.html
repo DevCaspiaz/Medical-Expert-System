@@ -19,7 +19,7 @@
 </head>
 <body>
 
-    <img src="./assets/img/dna.png" alt="dna image" id="dna-1">
+    <img src="./assets/img/dna.png" alt="dna image" id="dna-1" aria-hidden="true">
 
     <header class="header">
 
@@ -31,27 +31,47 @@
         <div class="burger-menu-shadow"></div>
 
         <nav class="burger-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
+
             <button type="button" class="close-burger-btn" aria-label="Close Menu">
                 <img src="./assets/img/close.svg" alt="">
             </button>
 
+            <div class="burger-menu-logo">
+                <img src="./assets/img/logo.svg" alt="Medical Expert System Center">
+                <h2 class="burger-menu-logo__title">
+                    <span>Medical</span>
+                    <span>Expert</span>
+                    <span>System</span>
+                </h2>
+            </div>
+
             <ul class="burger-menu-list">
+
                 <li class="burger-list-item">
-                    <img src="./assets/img/about-us.svg" alt="">
+                    <img src="./assets/img/about-us.svg" alt="Stats">
                     <a href="#about-us" class="burger-list-link">About Us</a>
                 </li>
+
                 <li class="burger-list-item">
-                    <img src="./assets/img/doctors.svg" alt="">
+                    <img src="./assets/img/doctors.svg" alt="DoctorS">
                     <a href="#doctor" class="burger-list-link">Doctors</a>
                 </li>
+
                 <li class="burger-list-item">
-                    <img src="./assets/img/blog.svg" alt="">
+                    <img src="./assets/img/blog.svg" alt="Blog">
                     <a href="#blog" class="burger-list-link">Blog</a>
                 </li>
+
                 <li class="burger-list-item">
-                    <img src="./assets/img/contact.svg" alt="">
+                    <img src="./assets/img/contact.svg" alt="Contact">
                     <a href="#contact" class="burger-list-link">Contact</a>
                 </li>
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/diagnosis-icon.svg" alt="Diagnosis">
+                    <a href="#" class="burger-list-link">Diagnosis</a>
+                </li>
+
             </ul>
 
             <div class="enter">
@@ -65,11 +85,9 @@
         </nav>
 
 
-        
-        <!-- until here -->
 
 
-        <img src="./assets/img/logo.svg" alt="logo">
+        <img src="./assets/img/logo.svg" alt="Medical Expert System logo">
 
         <nav aria-label="Main" class="destkop-menu">
             <ul class="list header-list">
@@ -122,7 +140,7 @@
 
                     </div>
 
-                    <div class="hero-card-item item-2 border">
+                    <div class="hero-card-item border">
 
                         <div class="card-item-num">20+</div>
 
@@ -596,18 +614,18 @@
             <nav class="footer-nav">
 
                 <ul class="footer-list">
-                    <li class="footer-list__title"><strong>About Us</strong></li>
-                    <li class="footer-list__item"><a href="#">Doctors</a></li>
-                    <li class="footer-list__item"><a href="#">Blog</a></li>
+                    <li class="footer-list__title">About Us</li>
+                    <li class="footer-list__item"><a href="#doctor">Doctors</a></li>
+                    <li class="footer-list__item"><a href="#blog">Blog</a></li>
                 </ul>
 
                 <ul class="footer-list">
-                    <li class="footer-list__title"><strong>Service</strong></li>
+                    <li class="footer-list__title">Service</li>
                     <li class="footer-list__item"><a href="#">Diagnosis</a></li>
                 </ul>
 
                 <ul class="footer-list" id="contact">
-                    <li class="footer-list__title"><strong>Contact</strong></li>
+                    <li class="footer-list__title">Contact</li>
                     <li class="footer-list__item">
                         <a href="tel:11234567890" class="footer-icon">
                             <img src="./assets/img/phone-icon.svg" alt="Phone Icon">
@@ -628,13 +646,13 @@
 
                 <h4 class="footer-mail__title">Enter your email to stay updated.</h4>
 
-                <div class="footer-mail-input">
+                <label for="footer-mail" class="footer-mail-input">
 
-                    <input type="email" placeholder="example@gmail.com" autocomplete="off">
+                    <input type="email" placeholder="example@gmail.com">
 
                     <button type="submit" class="mail-btn"><img src="./assets/img/arrow-send.svg" alt="Send button"></button>
 
-                </div>
+                </label>
 
             </form>
 
@@ -643,6 +661,15 @@
         <p class="copyright">&copy;2026 — Copyright</p>
         
     </footer>
+
+
+    <!-- Back To Top -->
+
+    <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
+        <img src="./assets/img/top-icon.svg" alt="Back to Top">
+    </a>
+
+    <!-- Js link -->
 
     <script src="./assets/js/script.js"></script>
     

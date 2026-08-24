@@ -271,3 +271,35 @@ faqItems.forEach(item => {
 
 
 
+const header = document.querySelector (".header");
+const backTopBtn = document.querySelector("[data-back-top-btn]");
+
+let lastScrollPos = 0;
+
+const hideHeader = function (){
+    const isScrollBottom = lastScrollPos < window.scrollY;
+    if(isScrollBottom){
+        header.classList.add("hide");
+    }else{
+        header.classList.remove("hide");
+    }
+
+    lastScrollPos = window.scrollY
+}
+
+let scrollTicking = false;
+const updateScrollUI = function () {
+  const scrolled = window.scrollY >= 50;
+  header.classList.toggle("active", scrolled);
+  backTopBtn.classList.toggle("active", scrolled);
+  if (scrolled) hideHeader();
+  else header.classList.remove("hide");
+  scrollTicking = false;
+};
+window.addEventListener("scroll", function () {
+  if (!scrollTicking) {
+    scrollTicking = true;
+    requestAnimationFrame(updateScrollUI);
+  }
+}, { passive: true });
+updateScrollUI();

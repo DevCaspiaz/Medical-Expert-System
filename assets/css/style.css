@@ -1,195 +1,12 @@
-:root {
-    /*!Colors  */
-    --btn-color: #0D6EFD;
-    --hover-color: #6f9bdd9b;
-    --copy-right-color: #CBDADA;
-    --black-light: #1D1D1F;
-    --black-dark: #020202;
-    --gray-dark:#18191F;
-    --title-smoky: #212529;
-    --smoky-1: #4B5563;
-    --smoky-2: #7A7A7A;
-    --smoky-3: #828080;
-    --blue-1: #111827;
-    --blue-2: #16191C;
-    --white-1: #FDFDFD;
-    --white-2: #FFFFFF;
-    --border-1: #F4511E;
-    --glass-bg: #FFFFFF8F;
-    
+@import url("./reset.css");
+
+@import url("./variables.css");
+
+@import url("./components.css");
 
 
 
 
-    /* Typography  */
-    --font-family: 'Poppins', sans-serif;
-
-
-
-    /** Font Size  */
-    --FontSize-small: 1.4rem;
-    --FontSize-regular-1: 1.6rem;
-    --FontSize-regular-2: 1.8rem;
-    --FontSize-regular-3: 2rem;
-    --FontSize-regular-4: 2.4rem;
-    --FontSize-title-mobil: 3rem;
-    --FontSize-title-1: 4rem;
-    --FontSize-header-1: 4.8rem;
-    --FontSize-header-2: 5.6rem;
-
-    /** Font Weight */
-
-
-
-    /** Line-height  */
-    --line-height-regular: 100%;
-    --line-height-1: 120%;
-    --line-height-2: 150%;
-
-    /** Letter Spacing  */
-
-    /** Border Radius  */
-    --small-radius-1: .4rem;
-    --small-radius-2: .5rem;
-    --line-radius: 1rem;
-    --regular-radius: 1.6rem;
-    --regular-radius-2: 2rem;
-    --circle-radius: 50%;
-
-}
-
-
-/* RESET */
-
-*,
-*::before,
-*::after{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-li { list-style: none;}
-
-a, img, input, button { display: block;}
-
-a { text-decoration: none;}
-
-img { height: auto;}
-
-input, button {
-    background-color: transparent;
-    border: none;
-    font: inherit;
-}
-
-input { 
-    width: 100%;
-    outline: none;
-}
-
-button { cursor: pointer;}
-
-html {
-    scroll-behavior: smooth;
-    font-size: 62.5%;
-}
-
-body {
-    background: linear-gradient(181deg, #cad3fa 0%, #e9eaf2 50%, #c7bad3 100%);
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    min-height: 100vh;
-    font-family: var(--font-family);
-    overflow-x: hidden;
-}
-
-#dna-1 {
-    position: absolute;
-    right: 0;
-    top: -6rem;
-    z-index: -1;
-    animation: move 5s linear infinite;
-    transform: rotate(-25deg);
-}
-
-
-
-@keyframes move {
-    0%,
-    100% {
-        transform: rotate(-25deg) translateY(0);
-    }
-
-    50% {
-        transform: rotate(-25deg) translateY(2rem);
-    }
-}
-
-
-
-header, main, footer>* {
-    width: 60%;
-    margin-inline: auto;
-}
-
-.btn {
-    width: max-content;
-    padding: .8rem 1.6rem;
-    border: 1px solid var(--btn-color);
-    font-size: var(--FontSize-regular-3);
-    transition: all .2s;
-}
-
-.btn:is(:hover, :focus-visible) { 
-    transform: scale(1.05);
-    background-color: var(--blue-1);
-    color: var(--white-2);
-    border-color: var(--blue-1);
-}
-
-
-
-.btn-1 {
-    color: var(--white-2);
-    background-color: var(--btn-color);
-    border-radius: var(--small-radius-2);
-}
-
-.btn-2 {
-    color: var(--btn-color);
-    background-color: transparent;
-    font-size: var(--FontSize-regular-1);
-    border-radius: var(--small-radius-1);
-}
-
-.section { margin-block-end: 12rem;}
-
-.section-title {
-    font-size: var(--FontSize-title-1);
-    color: var(--gray-dark);
-    font-weight: 700;
-    margin-inline: auto;
-    position: relative;
-    width: max-content;
-    margin-block-end: 4rem;
-}
-
-.section-title::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 0.3rem;
-    border-radius: var(--small-radius-1);
-    background-color: var(--btn-color);
-}
-
-.border { 
-    border: 1px solid var(--glass-bg);
-    border-radius: var(--regular-radius);
-}
 
 /* Header */
 .header {
@@ -259,6 +76,7 @@ header, main, footer>* {
     left: 0;
     background-color:rgba(255, 255, 255, 0.406);
     backdrop-filter: blur(16px) brightness(0.97) grayscale(11%);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
     width: 60vw;
     z-index: 998;
     padding-block-start: 4rem;
@@ -278,15 +96,37 @@ header, main, footer>* {
     width: 100%;
     top: 0;
     left: 0;
-    background-color: rgba(134, 145, 242, 0.39);
+    background-color: rgba(166, 174, 239, 0.39);
     opacity: 1;
-    z-index: 9;
+    z-index: 997;
 }
 
 .burger-menu-shadow.is-visible { display: block;}
 
 body.menu-open{
     overflow: hidden;
+}
+
+.burger-menu-logo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-block: 2rem;
+    padding: 1rem;
+}
+
+.burger-menu-logo img[alt="Medical Expert System Center"] {
+    width: 5rem;
+    height: 5rem;
+}
+
+.burger-menu-logo .burger-menu-logo__title {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--FontSize-small);
+    font-weight: 500;
+    line-height: var(--line-height-1);
 }
 
 .burger-menu-btn {display: none;}
@@ -475,7 +315,7 @@ body.menu-open{
 /* Comment Section */
 
 .comment .container {
-    background-color: #FFFFFF66;
+    background-color: var(--glass-bg);
     padding-block: 5rem;
     padding-inline: 15rem;
 }
@@ -600,6 +440,7 @@ body.menu-open{
 .blog .btn { margin-inline: auto;}
 
 .blog .see-ctrl {
+    display: inline-block;
     cursor: pointer;
     color: var(--btn-color);
 }
@@ -609,12 +450,12 @@ body.menu-open{
 
 .faq .container {
     padding: 9rem 12rem;
-    background-color: #FFFFFF66;
+    background-color: var(--glass-bg);
 }
 
 .faq-item { 
     padding: 3rem 4rem;
-    border-bottom: 1px solid #caccdb;
+    border-bottom: 1px solid var(--copy-right-color);
 }
 
 .faq-item:last-child {
@@ -637,7 +478,11 @@ body.menu-open{
 
 .faq-question .faq-question-title, .faq-question .icon { cursor: pointer;}
 
-.faq-question .icon { font-size: var(--FontSize-regular-3);}
+.faq-question .icon { 
+    width: 3rem;
+    height: 3rem;
+    font-size: var(--FontSize-regular-3);
+}
 
 .faq-answer { 
     width: 90%;
@@ -658,7 +503,6 @@ body.menu-open{
 
 .footer {
     width: 100%;
-    height: 40rem;
     background-color: var(--blue-2);
     padding-block: 7rem;
     display: flex;
@@ -746,7 +590,7 @@ body.menu-open{
 }
 
 .footer-mail-input input, .footer-mail-input button {
-    border: 1px solid #0D6EFD;
+    border: 1px solid var(--btn-color);
     padding: 1.5rem 3rem;
 }
 
@@ -771,6 +615,29 @@ body.menu-open{
 }
 
 
+/* Back to Top*/
+
+.back-top-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: var(--regular-radius);
+  background-color: var(--glass-bg);
+  display: grid;
+  place-items: center;
+  z-index: 4;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.back-top-btn.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+
 
 
 
@@ -787,9 +654,11 @@ body.menu-open{
         padding-inline: 1rem;
     }
 
+    .section { margin-block-end: 6rem;}
+
     .section-title { 
         text-align: center;
-        font-size: var(--FontSize-title-mobil);
+        font-size: var(--FontSize-title-mobile);
     }
 
     .section-title::after {
@@ -806,7 +675,7 @@ body.menu-open{
     
     .header .enter span { font-size: clamp(1.875rem, 1.214vw + 1.723rem, 2.5rem);}
 
-    .header img[alt="logo"] {
+    .header img[alt="Medical Expert System logo"] {
         width: clamp(2.5rem, calc(1.8182rem + 2.131vw), 4rem);
         height: clamp(2.5rem, calc(1.8182rem + 2.131vw), 4rem);
     }
@@ -818,7 +687,7 @@ body.menu-open{
     .burger-menu-btn { display: block;}
 
     .burger-list-link, .burger-menu .enter span {
-        font-size: clamp(2.188rem, 1.214vw + 2.036rem, 2.813rem);
+        font-size: clamp(1.188rem, 1.214vw + 2rem, 2rem);
     }
 
 
@@ -841,6 +710,7 @@ body.menu-open{
         width: 100%;
         flex-wrap: wrap;
         gap: 2rem;
+        justify-content: space-evenly;
     }
 
     .hero-card-item {
@@ -855,7 +725,7 @@ body.menu-open{
     }
 
     .doctor-card-item {
-        width: 75%;
+        width: 70%;
     }
 
     .card-item-info {
@@ -897,9 +767,6 @@ body.menu-open{
 
 
     /**Footer */
-    .footer {
-        height: 100%;
-    }
 
     .footer-items, .footer-nav {
         flex-direction: column;
