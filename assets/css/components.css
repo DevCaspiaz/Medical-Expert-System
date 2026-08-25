@@ -1,7 +1,12 @@
+article {
+    position: relative;
+}
+
+
 #dna-1 {
     position: absolute;
-    right: 0;
-    top: -6rem;
+    right: -36rem;
+    top: -26rem;
     z-index: -1;
     animation: move 5s linear infinite;
     transform: rotate(-25deg);

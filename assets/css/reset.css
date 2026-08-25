@@ -34,11 +34,16 @@ html {
     font-size: 62.5%;
 }
 
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     background: linear-gradient(181deg, #cad3fa 0%, #e9eaf2 50%, #c7bad3 100%);
     background-repeat: no-repeat;
     background-attachment: fixed;
     min-height: 100vh;
     font-family: var(--font-family);
-    overflow-x: hidden;
 }

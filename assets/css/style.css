@@ -620,7 +620,7 @@ body.menu-open{
 .back-top-btn {
   position: fixed;
   bottom: 2rem;
-  right: 2rem;
+  left: 2rem;
   width: 5.5rem;
   height: 5.5rem;
   border-radius: var(--regular-radius);
@@ -648,9 +648,16 @@ body.menu-open{
 
 @media (max-width: 1024px) {
 
+    #dna-1 {
+        right: -20rem;
+    }
+
+    body{
+        overflow-x: hidden;
+    }
+
     header, main, footer>* { 
         width: 85%;
-        overflow: hidden;
         padding-inline: 1rem;
     }
 
