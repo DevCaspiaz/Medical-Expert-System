@@ -4,77 +4,18 @@
 
 @import url("./components.css");
 
-.btn { 
-    width: 100%;
-    text-align: center;
-    margin-block: 1rem;
-}
-
+@import url("./register-component.css");
 
 /* MAIN */
 
+
 .container {
-    position: absolute;
-    width: min(554px, 80vw);
     background-color: var(--glass-bg);
     backdrop-filter: blur(4.47px);
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     border: 1px solid #FFFFFF66;
     border-radius: var(--regular-radius);
     padding: clamp(40px, 6.4vw, 90px);
 }
-
-
-
-.content-title {
-    font-weight: 600;
-    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 1.8rem);
-    line-height: var(--line-height-1);
-    color: var(--black-dark);
-    margin-block-end: 4rem;
-}
-
-/* Form */
-
-form * {
-    font-weight: 400;
-    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 1.3rem);
-    line-height: var(--line-height-2);
-}
-
-form input[type="number"]::-webkit-inner-spin-button,
-input[type="number"]::-webkit-outer-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-}
-
-form input {
-    background-color: var(--white-2);
-    border: 1px solid #CED4DA;
-    border-radius: var(--small-radius-1);
-    padding: 1rem;
-    margin-block-start: 1rem;
-    margin-block-end: 2rem;
-}
-
-
-
-.password{ position: relative;}
-
-.password button {
-    position: absolute;
-    right: 1rem;
-    bottom: 1rem;
-    cursor: pointer;
-}
-
-.visibility-on { display: none;}
-
-.visibility-off { display: block;}
-
-
 
 /**REMEMBER ME  */
 
@@ -114,21 +55,6 @@ form input {
         flex-direction: column;
         align-items: flex-start;
         gap: 1rem;
-    }
-
-    #dna-1 {
-        opacity: .5;
-    }
-
-    @keyframes move {
-        0%,
-        100% {
-            transform: rotate(-25deg) translateY(0);
-        }
-
-        50% {
-            transform: rotate(-25deg) translateY(2rem);
-        }
     }
 }
 

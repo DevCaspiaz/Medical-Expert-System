@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg">
+    <title>Medical Expert System | Contact</title>
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="./assets/css/contact.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="header">
+
+        <!-- Burger Menu -->
+        <button type="button" class="burger-menu-btn" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <img src="./assets/img/menu.svg" alt="">
+        </button>
+
+        <div class="burger-menu-shadow"></div>
+
+        <nav class="burger-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
+
+            <button type="button" class="close-burger-btn" aria-label="Close Menu">
+                <img src="./assets/img/close.svg" alt="">
+            </button>
+
+            <div class="burger-menu-logo">
+                <img src="./assets/img/logo.svg" alt="Medical Expert System Center">
+                <h2 class="burger-menu-logo__title">
+                    <span>Medical</span>
+                    <span>Expert</span>
+                    <span>System</span>
+                </h2>
+            </div>
+
+            <ul class="burger-menu-list">
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/about-us.svg" alt="Stats">
+                    <a href="#about-us" class="burger-list-link">About Us</a>
+                </li>
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/doctors.svg" alt="DoctorS">
+                    <a href="#doctor" class="burger-list-link">Doctors</a>
+                </li>
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/blog.svg" alt="Blog">
+                    <a href="#blog" class="burger-list-link">Blog</a>
+                </li>
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/contact.svg" alt="Contact">
+                    <a href="#contact" class="burger-list-link">Contact</a>
+                </li>
+
+                <li class="burger-list-item">
+                    <img src="./assets/img/diagnosis-icon.svg" alt="Diagnosis">
+                    <a href="#" class="burger-list-link">Diagnosis</a>
+                </li>
+
+            </ul>
+
+            <div class="enter">
+
+                <a href="./login.html" class="enter-btn">
+                    <img src="./assets/img/enter-icon.svg" alt="enter icon">
+                    <span>Enter</span>
+                </a>
+
+            </div>
+        </nav>
+
+
+
+
+        <img src="./assets/img/logo.svg" alt="Medical Expert System logo">
+
+        <nav aria-label="Main" class="destkop-menu">
+            <ul class="list header-list">
+                <li class="list-item"><a href="#about-us" class="list-link active-link-1">About Us</a></li>
+                <li class="list-item"><a href="#doctor" class="list-link active-link-2">Doctors</a></li>
+                <li class="list-item"><a href="#blog" class="list-link active-link-3">Blog</a></li>
+                <li class="list-item"><a href="#contact" class="list-link active-link-4">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="enter">
+
+            <a href="./login.html" class="enter-btn">
+                <img src="./assets/img/enter-icon.svg" alt="enter icon">
+                <span>Enter</span>
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <h1 class="contact-title">Medical expert system consultation acceptance</h1>
+
+        <div class="contact-container">
+            
+            <p class="warning">* indicates required fields</p>
+
+            <form action="#" class="contact-form">
+
+                <div class="personal form-part">
+
+                    <label for="name" class="form-label">
+
+                        <p class="label-text">Name<span class="warning-span">*</span> </p>
+                        
+                        <input type="text" name="name" id="name" autocomplete="additional-name" placeholder="Ali" required>
+
+                    </label>
+
+                    <label for="surname" class="form-label">
+
+                        <p class="label-text">Surname<span class="warning-span">*</span> </p>
+                        
+                        <input type="text" name="surname" id="surname" autocomplete="additional-name" placeholder="Mammedli" required>
+
+                    </label>
+
+                    <label for="father-name" class="form-label">
+
+                        <p class="label-text">Father Name<span class="warning-span">*</span></p> 
+                        
+                        <input type="text" name="father-name" id="father-name" autocomplete="additional-name" placeholder="Mammed" required>
+
+                    </label>
+                    
+                </div>
+
+                <div class="data form-part">
+
+                    <label for="fin" class="form-label">
+
+                        <p class="label-text">FIN<span class="warning-span">*</span></p>
+
+                        <input type="text" inputmode="numeric" placeholder="XXXXXXX"  required>
+
+                    </label>
+
+                    <label for="mobile-number" class="form-label">
+
+                        <p class="label-text">Mobil Number<span class="warning-span">*</span></p>
+
+                        <div class="label-mobile-number">
+
+                            <select name="mobil-number" id="mobile-number" class="label-select" required>
+                                <option value="123">123</option>
+                                <option value="456">456</option>
+                                <option value="789">789</option>
+                            </select>
+
+                            <input type="tel" name="mobile-number" placeholder="045 67 89" required>
+
+                        </div>
+
+                    </label>
+                    
+                    
+                    <label for="email" class="form-label">
+
+                        <p class="label-text">Email Address<span class="warning-span">*</span></p>
+
+                        <input type="email" name="email" id="email" placeholder="example@gmail.com">
+
+                    </label>
+
+                </div>
+
+                <div class="type form-part">
+
+                    <label for="application" class="application-type">
+
+                        <p class="label-text">Application type<span class="warning-span">*</span></p>
+
+                        <select name="application" id="application" class="label-select" required>
+                            
+                            <option value="" disabled selected>Doctor registration</option>
+                            <option value="Registration-1">Registration 1</option>
+                            <option value="Registration-2">Registration 2</option>
+                            <option value="Registration-3">Registration 3</option>
+                            <option value="Registration-4">Registration 4</option>
+
+                        </select>
+
+                    </label>
+
+                    <div class="application">
+
+                        <label for="initial-app">
+                            <input type="radio" name="application" id="initial-app" required>
+                            <p class="application-text">Initial application</p>
+                        </label>
+
+                        <label for="repeat-app">
+                            <input type="radio" name="application" id="repeat-app" required>
+                            <p class="application-text">Repeat application</p>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="application-textarea form-label">
+                    
+                    <label for="application-textarea" class="textarea-label label-text">
+                        Application text (max 1500 words)<span class="warning-span">*</span>
+                    </label>
+
+                    <textarea name="application-textarea" id="application-textarea" required></textarea>
+
+                </div>
+
+                <div class="file">
+                    <label for="file" class="file-label label-text">
+                        <img src="./assets/img/upload.svg" alt=""><span>Attach file</span>
+                        <input type="file" name="file" id="file" required>
+                    </label>
+                    <label for="">Max. 10MB</label>
+                </div>
+
+                <div class="submit">
+
+                    <label for="checking" class="checking-label">
+                        <input type="checkbox" name="checking" id="checking">
+                        <span>I accept the <a href="#">terms</a> of the application.</span>
+                    </label>
+
+                    <button type="submit" class="btn btn-1">Send Application</button>
+
+                </div>
+                
+
+            </form>
+
+        </div>
+
+
+    </main>
+
+
+
+    <script src="./assets/js/script.js"></script>
+    
+</body>
+</html>

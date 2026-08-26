@@ -1,0 +1,91 @@
+
+.btn { 
+    width: 100%;
+    text-align: center;
+    margin-block: 1rem;
+}
+
+/* Main */
+.container {
+    position: absolute;
+    width: min(554px, 80vw);
+    min-height: 450px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.content-title {
+    font-weight: 600;
+    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 1.8rem);
+    line-height: var(--line-height-2);
+    color: var(--black-dark);
+    text-align: center;
+    margin-block-end: 4rem;
+}
+
+.back-btn {
+    position: absolute;
+    top: 3rem;
+    left: 4rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.back-btn-span {
+    font-weight: 400;
+    font-size: var(--FontSize-regular-1);
+    line-height: var(--line-height-1);
+    color: var(--btn-color);
+}
+
+form * {
+    font-weight: 400;
+    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 1.3rem);
+    line-height: var(--line-height-2);
+}
+
+form input {
+    background-color: var(--white-2);
+    border: 1px solid #CED4DA;
+    border-radius: var(--small-radius-1);
+    padding: 1rem;
+    margin-block-start: 1rem;
+    margin-block-end: 2rem;
+}
+
+form input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.password{ 
+    position: relative;
+    display: block;
+}
+
+.password button {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    cursor: pointer;
+}
+
+.visibility-on { display: none;}
+
+.visibility-off { display: block;}
+
+
+@media (max-width: 1024px) {
+
+    .btn {
+        font-size: var(--FontSize-regular-2);
+    }
+
+    .content-title {
+        color: var(--black-light);
+    }
+
+}

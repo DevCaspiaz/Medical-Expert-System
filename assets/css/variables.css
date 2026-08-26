@@ -7,6 +7,7 @@
     --black-dark: #020202;
     --gray-dark:#18191F;
     --title-smoky: #212529;
+    --label-text: #212121;
     --smoky-1: #4B5563;
     --smoky-2: #7A7A7A;
     --smoky-3: #828080;
@@ -15,7 +16,11 @@
     --white-1: #FDFDFD;
     --white-2: #FFFFFF;
     --border-1: #F4511E;
+    --warning: #DC3545;
     --glass-bg: #FFFFFF8F;
+    --border-color: #FFFFFFB2;
+    --border-input: #CED4DA;
+    --place-holder: #6C757D;
     
 
 

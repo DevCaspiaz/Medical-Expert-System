@@ -6,163 +6,6 @@
 
 
 
-
-
-/* Header */
-.header {
-    background-color: var(--white-1);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-block: 0.7rem;
-    padding-inline: clamp(1rem, calc(-7.68rem + 12.4vw), 7.2rem);
-    margin-top: 4rem;
-    border-radius: var(--regular-radius-2);
-}
-
-.list {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: .5rem;
-}
-
-.list-item, .burger-list-item {padding: 1rem;}
-
-.list-link, .burger-list-link {
-    position: relative;
-    font-size: var(--FontSize-regular-1);
-    color: var(--black-light);
-    padding: .2rem;
-    transition: transform .2s;
-}
-
-.list-link::after {
-    content: "";
-    position: absolute;
-    width: 0;
-    height: .15rem;
-    border-radius: var(--line-radius);
-    background-color: var(--hover-color);
-    bottom: 0;
-    left: 0;
-    transition: width .2s;
-}
-
-.list-link:is(:hover, :focus-visible) {transform: translateY(-.2rem);}
-
-.list-link:is(:hover, :focus-visible)::after {width: 100%;}
-
-.enter .enter-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    font-size: var(--FontSize-regular-1);
-    color: var(--black-light);
-}
-.enter span, .enter img { transition: transform .2s;}
-.enter .enter-btn:is(:hover, :focus-visible) span { transform: translateX(2px);}
-.enter .enter-btn:is(:hover, :focus-visible) img { transform: translateX(-2px);}
-
-
-/* Mobil */
-
-.burger-menu  {
-    position: fixed;
-    min-height: 100vh;
-    height: 100%;
-    top: 0;
-    left: 0;
-    background-color:rgba(255, 255, 255, 0.406);
-    backdrop-filter: blur(16px) brightness(0.97) grayscale(11%);
-    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
-    width: 60vw;
-    z-index: 998;
-    padding-block-start: 4rem;
-    padding-inline-start: 2rem;
-    transform: translateX(-100%);
-    transition: transform .3s;
-}
-
-.burger-menu.is-open {
-    transform: translateX(0);
-}
-
-.burger-menu-shadow {
-    display: none;
-    position: fixed;
-    min-height: 100vh;
-    width: 100%;
-    top: 0;
-    left: 0;
-    background-color: rgba(166, 174, 239, 0.39);
-    opacity: 1;
-    z-index: 997;
-}
-
-.burger-menu-shadow.is-visible { display: block;}
-
-body.menu-open{
-    overflow: hidden;
-}
-
-.burger-menu-logo {
-    display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 1rem;
-    margin-block: 2rem;
-    padding: 1rem;
-}
-
-.burger-menu-logo img[alt="Medical Expert System Center"] {
-    width: 5rem;
-    height: 5rem;
-}
-
-.burger-menu-logo .burger-menu-logo__title {
-    display: flex;
-    flex-direction: column;
-    font-size: var(--FontSize-small);
-    font-weight: 500;
-    line-height: var(--line-height-1);
-}
-
-.burger-menu-btn {display: none;}
-
-.burger-menu .enter-btn {
-    padding: 1rem 1.5rem;
-    justify-content: flex-start;
-}
-
-.burger-menu .burger-menu-list {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: space-between;
-    height: 40vh;
-    margin-block: 1rem 5rem;
-}
-
-.burger-menu-list .burger-list-item {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-}
-
-
-.close-burger-btn img {
-    padding: 1rem;
-    cursor: pointer;
-}
-
-
-
-
-
-
 /* Main */
 
 /* Hero Section */
@@ -189,7 +32,7 @@ body.menu-open{
 
 .hero-card {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -620,7 +463,7 @@ body.menu-open{
 .back-top-btn {
   position: fixed;
   bottom: 2rem;
-  left: 2rem;
+  right: 2rem;
   width: 5.5rem;
   height: 5.5rem;
   border-radius: var(--regular-radius);
@@ -648,54 +491,6 @@ body.menu-open{
 
 @media (max-width: 1024px) {
 
-    #dna-1 {
-        right: -20rem;
-    }
-
-    body{
-        overflow-x: hidden;
-    }
-
-    header, main, footer>* { 
-        width: 85%;
-        padding-inline: 1rem;
-    }
-
-    .section { margin-block-end: 6rem;}
-
-    .section-title { 
-        text-align: center;
-        font-size: var(--FontSize-title-mobile);
-    }
-
-    .section-title::after {
-        display: none;
-    }
-    /* HEADER */
-    .header { 
-        display: flex;
-        justify-content: flex-start;
-        gap: 3rem;
-        padding-inline: 3rem;
-    }
-
-    
-    .header .enter span { font-size: clamp(1.875rem, 1.214vw + 1.723rem, 2.5rem);}
-
-    .header img[alt="Medical Expert System logo"] {
-        width: clamp(2.5rem, calc(1.8182rem + 2.131vw), 4rem);
-        height: clamp(2.5rem, calc(1.8182rem + 2.131vw), 4rem);
-    }
-
-    .destkop-menu {display: none;}
-
-    .enter { margin-left: auto;}
-
-    .burger-menu-btn { display: block;}
-
-    .burger-list-link, .burger-menu .enter span {
-        font-size: clamp(1.188rem, 1.214vw + 2rem, 2rem);
-    }
 
 
     /* *MAIN */

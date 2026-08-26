@@ -4,73 +4,21 @@
 
 @import url("./components.css");
 
-.btn { 
-    width: 100%;
-    text-align: center;
-    margin-block: 1rem;
-}
+@import url("./register-component.css");
+
 
 
 /* MAIN */
 
+
 .container {
-    position: absolute;
-    width: min(554px, 80vw);
     background-color: var(--glass-bg);
     backdrop-filter: blur(4.47px);
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     border: 1px solid #FFFFFF66;
     border-radius: var(--regular-radius);
 }
 
-.back-btn {
-    position: absolute;
-    top: 3rem;
-    left: 4rem;
-    display: flex;
-    align-items: center;
-    gap: .5rem;
-}
-
-.back-btn-span {
-    font-weight: 400;
-    font-size: var(--FontSize-regular-1);
-    line-height: var(--line-height-1);
-    color: var(--btn-color);
-}
-
 .content { padding: 10rem 8rem;}
-
-.content-title {
-    font-weight: 600;
-    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 2rem);
-    line-height: var(--line-height-1);
-    color: var(--black-dark);
-    text-align: center;
-    margin-block-end: 4rem;
-}
-
-
-
-form * {
-    user-select: none;
-    --webkit-user-select: none;
-    font-weight: 400;
-    font-size: clamp(1.3rem, 0.693vw + 0.696rem, 1.3rem);
-    line-height: var(--line-height-2);
-}
-
-form input {
-    background-color: var(--white-2);
-    border: 1px solid #CED4DA;
-    border-radius: var(--small-radius-1);
-    padding: 1rem;
-    margin-block-start: 1rem;
-    margin-block-end: 2rem;
-}
-
 
 @media (max-width: 480px) {
 

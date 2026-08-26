@@ -1,0 +1,231 @@
+@import url("./reset.css");
+
+@import url("./variables.css");
+
+@import url("./components.css");
+
+
+.active-link-4 {color: var(--btn-color);}
+
+.contact-title {
+    font-weight: 600;
+    font-size: clamp(1.6rem, 1.3436rem + 0.641vw, 2rem);
+    color: var(--black-dark);
+    line-height: var(--line-height-2);
+    text-align: center;
+    margin-block: 5.2rem 2rem;
+}
+
+.contact-container{
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(4.47px);
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: var(--regular-radius);
+    padding: clamp(.5rem, -1.487rem + 4.968vw, 3.6rem) clamp(2rem, -4.41rem + 16.026vw, 12rem);
+}
+
+.warning { 
+    color: var(--warning);
+    font-weight: 400;
+    font-size: clamp(1.2rem, 1.0718rem + 0.3205vw, 1.4rem);
+    margin-block-end: 2rem;
+}
+
+.warning-span { color: var(--warning);}
+
+
+/* Form */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.form-part {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.form-label {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+
+.contact-form .form-label {
+    flex-basis: 30%;
+}
+
+.label-text {
+    font-weight: 400;
+    font-size: clamp(1.3rem, 1.1077rem + 0.4808vw, 1.6rem);
+    line-height: var(--line-height-2);
+    color: var(--label-text);
+}
+
+.label-mobile-number {
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.label-select{
+    border: 1px solid var(--border-input);
+    padding: .5rem;
+}
+
+
+
+input, label { 
+    width: 100%;
+    font-size: var(--FontSize-small);
+}
+input, textarea {
+    background-color: var(--white-1);
+    border: 1px solid var(--border-input);
+    border-radius: var(--small-radius-1);
+    padding: .8rem;
+    margin: 0;
+}
+input::placeholder {
+    color: var(--place-holder);
+    font-weight: 400;
+    font-size: var(--FontSize-small);
+    line-height: var(--line-height-2);
+}
+
+.type { align-items: center;}
+
+.application, .application label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .5rem;
+}
+
+.application input {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+.application { 
+    width: 60%;
+}
+
+.application-text { font-size: var(--FontSize-small);}
+
+.application-type {
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+
+.application-type select, .application-type option {
+    outline: none;
+    border-radius: var(--small-radius-1);
+}
+
+.application-textarea {
+    flex-direction: column;
+    gap: .8rem;
+    width: 100%;
+}
+
+#application-textarea {
+    width: 100%;
+    resize: none;
+    height: 20rem;
+    font-size: var(--FontSize-regular-1);
+    color: var(--label-text);
+}
+
+.file-label {
+    width: max-content;
+    background-color: var(--white-2);
+    display: flex;
+    padding: 1rem;
+    border-radius: var(--small-radius-1);
+    cursor: pointer;
+    margin-block-end: .5rem;
+}
+.file-label span{
+    font-size: var(--FontSize-regular-1);
+    color: var(--place-holder);
+}
+#file {
+    display: none;
+}
+
+
+.submit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.checking-label {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    color: var(--place-holder);
+    font-size: var(--FontSize-small);
+}
+
+.checking-label a {
+    display: inline-block;
+}
+
+#checking {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+
+@media (max-width: 1270px) {
+    .form-part {
+        flex-wrap: wrap;
+    }
+    .contact-form .form-label { flex-basis: 40%;}
+
+    .application {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 1140px) {
+    .application { 
+        width: max-content;
+        justify-content: flex-start;
+    }
+    .application label {
+        justify-content: flex-start;
+    }
+} 
+
+@media (max-width: 1080px) {
+    .submit {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 600px){
+    .form-part {
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+
+    .contact-form .form-label {
+        flex-basis: 100%;
+    }
+
+    .checking-label { width: 100%;}
+    
+}
+
