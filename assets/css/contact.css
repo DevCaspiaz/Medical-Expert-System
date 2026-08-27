@@ -4,6 +4,10 @@
 
 @import url("./components.css");
 
+@import url("./header.css");
+
+@import url("./footer.css");
+
 
 .active-link-4 {color: var(--btn-color);}
 
@@ -23,6 +27,7 @@
     border: 1px solid var(--border-color);
     border-radius: var(--regular-radius);
     padding: clamp(.5rem, -1.487rem + 4.968vw, 3.6rem) clamp(2rem, -4.41rem + 16.026vw, 12rem);
+    margin-block-end: 7rem;
 }
 
 .warning { 
@@ -80,18 +85,16 @@
 
 
 
-input, label { 
-    width: 100%;
-    font-size: var(--FontSize-small);
-}
-input, textarea {
+.contact-container input, .contact-container label { font-size: var(--FontSize-small);}
+.contact-container input, .contact-container textarea {
     background-color: var(--white-1);
     border: 1px solid var(--border-input);
     border-radius: var(--small-radius-1);
+    width: 100%;
     padding: .8rem;
     margin: 0;
 }
-input::placeholder {
+.contact-container input::placeholder {
     color: var(--place-holder);
     font-weight: 400;
     font-size: var(--FontSize-small);
@@ -132,7 +135,6 @@ input::placeholder {
 .application-textarea {
     flex-direction: column;
     gap: .8rem;
-    width: 100%;
 }
 
 #application-textarea {
@@ -178,6 +180,7 @@ input::placeholder {
 
 .checking-label a {
     display: inline-block;
+    color: var(--btn-color);
 }
 
 #checking {

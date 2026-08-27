@@ -1,0 +1,122 @@
+@import url("./reset.css");
+
+@import url("./variables.css");
+
+@import url("./components.css");
+
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    background-color: var(--blue-2);
+    padding-block: 7rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footer .copyright { 
+    text-align: center;
+    color: var(--copy-right-color);
+    margin-block-start: 10rem;
+    font-size: var(--FontSize-small);
+    font-weight: 500;
+    line-height: var(--line-height-2);
+}
+
+.footer-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 5rem;
+}
+
+.footer-list .footer-list__title {
+    margin-block-end: .8rem;
+    color: var(--smoky-2);
+    font-weight: 500;
+    font-size: var(--FontSize-regular-1);
+    line-height: var(--line-height-2);
+}
+
+.footer-list .footer-list__item > a {
+    color: var(--white-1);
+    font-weight: 400;
+    font-size: var(--FontSize-regular-1);
+    line-height: var(--line-height-2);
+}
+
+.footer-list .footer-list__item {
+    position: relative;
+    padding-block-end: .1rem;
+}
+
+.footer-list .footer-list__item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 0.2rem;
+    background-color: var(--hover-color);
+    border-radius: var(--line-radius);
+    transition: width .2s;
+}
+
+.footer-list .footer-list__item:is(:hover, :focus-visible)::after {
+    width: 100%;
+}
+
+.footer-list .footer-list__item:not(:last-child) { margin-block-end: .4rem;}
+
+.footer-list .footer-icon { 
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-mail-form .footer-mail__title{
+    margin-block-end: 1.2rem;
+    color: var(--white-2);
+    font-size: var(--FontSize-regular-1);
+    font-weight: 400;
+    line-height: var(--line-height-regular);
+    text-align: left;
+}
+
+.footer-mail-form .footer-mail-input {
+    display: flex;
+}
+
+.footer-mail-input input {
+    min-width: 300px;
+}
+
+.footer-mail-input input, .footer-mail-input button {
+    border: 1px solid var(--btn-color);
+    padding: 1.5rem 3rem;
+}
+
+.footer-mail-input input {
+    border-top-left-radius: var(--regular-radius);
+    border-bottom-left-radius: var(--regular-radius);
+    color: var(--white-2);
+    font-size: var(--FontSize-regular-1);
+}
+
+.footer-mail-input button{
+    border-top-right-radius: var(--regular-radius);
+    border-bottom-right-radius: var(--regular-radius);
+    border-left-color: transparent;
+}
+
+.footer-mail-input input::placeholder {
+    color: var(--smoky-3);
+    font-size: var(--FontSize-regular-1);
+    font-weight: 500;
+    line-height: var(--line-height-regular);
+}

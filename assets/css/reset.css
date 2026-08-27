@@ -29,7 +29,7 @@ input {
     outline: none;
 }
 
-button { cursor: pointer;}
+button { cursor: pointer;}      
 
 html {
     scroll-behavior: smooth;
@@ -48,4 +48,5 @@ body {
     background-attachment: fixed;
     min-height: 100vh;
     font-family: var(--font-family);
+    padding-top: 4rem;
 }
